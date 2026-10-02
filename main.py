@@ -27,7 +27,7 @@ PARKING_RATE = 0.667
 
 # Models
 VEHICLE_MODEL_PATH = "yolov8n.pt"
-PLATE_MODEL_PATH = "./models/license_plate_detector.pt"
+PLATE_MODEL_PATH = "./models/LP-detection.pt" if os.path.exists("./models/LP-detection.pt") else "./models/license_plate_detector.pt"
 
 # Camera Settings
 CAMERA_INDEX = 0

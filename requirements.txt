@@ -11,3 +11,4 @@ pillow
 sentencepiece
 supabase
 python-dotenv
+pytesseract
